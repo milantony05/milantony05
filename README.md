@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I am using GitHub.
+
+[Portfolio](https://milantony.pages.dev) · [LinkedIn](https://www.linkedin.com/in/milantony) · [Credly](https://www.credly.com/users/milan-tony)
