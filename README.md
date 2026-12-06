@@ -17,4 +17,4 @@ Here are some ideas to get you started:
 
 I am using GitHub.
 
-[Portfolio](https://milantony.pages.dev) · [LinkedIn](https://www.linkedin.com/in/milantony) · [Credly](https://www.credly.com/users/milan-tony)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge)](https://milantony.pages.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/milantony) [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge)](https://www.credly.com/users/milantony)
